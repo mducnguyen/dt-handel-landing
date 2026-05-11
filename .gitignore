@@ -1,0 +1,13 @@
+.next
+node_modules
+dist
+coverage
+*.log
+.env
+.env.local
+.env*.local
+.idea/
+.playwright-mcp/
+*.png
+!frontend/public/*.png
+!frontend/assets/*.png
